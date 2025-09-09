@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+openai
+PyPDF2
+python-docx
+streamlit
+requests
+pdfplumber
